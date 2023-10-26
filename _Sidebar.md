@@ -1,4 +1,4 @@
-1. [Prep. Shopping list](#shopping_list)
+1. [Prep. Shopping list](https://github.com/Agreeable-f/Linux_Guide/wiki/Prep.-Shopping-List)
 2. [Step 1. Getting Linux on your USB](#step1)
     1. [Option 1. Balena Etcher](#o1balena)
         1. [Downloading Balena](#dlbalena)
