@@ -11,6 +11,6 @@ https://fedoraproject.org/workstation/download/
 
 Scroll down until you find this section and click the download icon on the far right. We'll be using the x86_64 version.
 
-![Fedora Linux download button](Images/Fedora_Linux_download.png)
+![Fedora Linux download button](https://github.com/Agreeable-f/Linux_Guide/blob/main/Images/Fedora_Linux_download.png)
 
 4. A tool to get the Linux ISO on to the usb. (This will be covered in [Step 1.](#step1))
