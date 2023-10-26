@@ -1,5 +1,4 @@
 1. [Prep. Shopping list](#shopping_list)
-    1. [Some important terms](#terms)
 2. [Step 1. Getting Linux on your USB](#step1)
     1. [Option 1. Balena Etcher](#o1balena)
         1. [Downloading Balena](#dlbalena)
@@ -19,4 +18,5 @@
             1. [Navigating Ventoy](#navventoy)
         3. [Changing the boot order](#bootorder)
 4. [Step 3. Learning Linux](#step3)
-    1. [The Live Environment](#liveenv)
+    1. [Some important terms](#terms)
+    2. [The Live Environment](#liveenv)
