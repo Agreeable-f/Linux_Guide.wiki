@@ -1,3 +1,5 @@
+<div id='isotoventoy'/>
+
 ### Putting Your ISO on your USB
 
 Putting your ISO on your USB is quite simple. Open file explorer and go to where you downloaded your Fedora Linux ISO (probably in your downloads). Then, on the left find where your USB drive is. If there are two partitions or two USB drives showing up, you'll want the larger one, or the one NOT named "VTOYEFI". (There may be two showing up as one is the ventoy partition (VTOYEFI) which is what boots up so you can select what iso you want to use. The other, larger one, is where you will store your ISO's. The best part is you can add as many as you can fit on your USB.)
