@@ -34,7 +34,7 @@ Navigation or more simply moving around in your BIOS is done mostly through arro
 <details>
 <summary> Optional step: Navigating Ventoy</summary>
 
-#### NOTE: If you used [Rufus](#o2rufus) or [Balena Etcher](#o1etcher) you can skip to [The Live Environment](#liveenv)
+#### NOTE: If you used [Rufus](#o2rufus) or [Balena Etcher](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-1.-Getting-Linux-on-your-USB#o1etcher) you can skip to [The Live Environment](#liveenv)
 
 Navigating Ventoy is pretty simple and not too different from how most Linux distros boot when installed.
 </details>
