@@ -41,7 +41,7 @@ Make sure everything is correct and if it is, click the big flash button and let
 
 ![Balena Etcher Flash Button](https://github.com/Agreeable-f/Linux_Guide/blob/main/Images/balena_flash_button.png)
 
-Let it finish and when it does, you're ready to use your USB. No need to un-plug it as we'll be using it in [Step 2.](#step2)
+Let it finish and when it does, you're ready to use your USB. No need to un-plug it as we'll be using it in [Step 2.](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-2.-Booting-into-Linux)
 </details>
 
 <div id='o2rufus'/>
@@ -84,7 +84,7 @@ Once your ISO has been selected you can click the "START" button at the bottom f
 
 ![Rufus Start Button](https://github.com/Agreeable-f/Linux_Guide/blob/main/Images/rufus_start_button.png)
 
-Let it finish doing it's thing and when it's done you can close Rufus. No need to un-plug your USB drive as we'll be using it in [Step 2.](#step2)
+Let it finish doing it's thing and when it's done you can close Rufus. No need to un-plug your USB drive as we'll be using it in [Step 2.](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-2.-Booting-into-Linux)
 </details>
 
 <div id='o3ventoy'/>
@@ -150,5 +150,5 @@ Putting your ISO on your USB is quite simple. Open file explorer and go to where
 
 Now that you've located your USB drive, simply drag and drop the ISO from your downloads to your USB. {idk if it asks to move or copy but here's this in case. "if it asks you to move or copy, selecting copy will leave a copy behind in case you want it for later."}
 
-You now have your ISO on your USB and you're ready for [Step 2.](#step2) No need to un-plug as we'll be using it shortly.
+You now have your ISO on your USB and you're ready for [Step 2.](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-2.-Booting-into-Linux) No need to un-plug as we'll be using it shortly.
 </details>
