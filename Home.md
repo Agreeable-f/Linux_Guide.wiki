@@ -5,6 +5,8 @@
 ### The method in this guide doesn't require you to install linux to try it out, however there will be instructions on how to do that as well.
 
 ### Contents
+[Home page and Table of Contents](https://github.com/Agreeable-f/Linux_Guide/wiki)
+
 1. [Prep. Shopping list](https://github.com/Agreeable-f/Linux_Guide/wiki/Prep.-Shopping-List)
 2. [Step 1. Getting Linux on your USB](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-1.-Getting-Linux-on-your-USB)
     1. [Option 1. Balena Etcher](#o1balena)
@@ -25,5 +27,5 @@
             1. [Navigating Ventoy](#navventoy)
         3. [Changing the boot order](#bootorder)
 4. [Step 3. Learning Linux](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-3.-Learning-Linux)
-    1. [The Live Environment](#liveenv)
-    2. [Some important terms](#terms)
+    1. [Some important terms](#terms)
+    2. [The Live Environment](#liveenv)
