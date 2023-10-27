@@ -93,6 +93,7 @@ Let it finish doing it's thing and when it's done you can close Rufus. No need t
 <details>
 <summary> Option 3. Ventoy </summary>
 <br>
+
 #### NOTE: Ventoy creates a [bootloader](#Term_Bootloader) on your USB drive that will allow you to select whatever ISO you want (as long as it's on the USB drive). It also allows you to quickly chose between whatever distro's ISO you have on your ventoy
 
 <div id='dlventoy'/>
