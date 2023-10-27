@@ -1,12 +1,14 @@
 ## Option 1. Balena Etcher (We'll be using this option for the rest of the guide.)
 
+(each section for this section is available individually on the side bar, or by clicking the header for that section) 
+
 Balena Etcher etches or burns the image on to that USB. Similar to burning a CD back in the day. This means that you will only be able to boot to that single ISO or image that's burned to that USB drive. Though much more limited this method is alot simpler and will serve it's purpose for this guide.
 
 #### NOTE: You can use your USB drive for other things after this. You'll just have to format your drive.
 
 <div id='dlbalena'/>
 
-### Downloading Balena Etcher
+### [Downloading Balena Etcher](https://github.com/Agreeable-f/Linux_Guide/wiki/Downloading-Etcher)
 
 Doanload link: https://etcher.balena.io/#download-etcher
 
@@ -18,7 +20,7 @@ Now plug in your USB drive and you're ready to use etcher.
 
 <div id='useetcher'/>
 
-### Using Etcher
+### [Using Etcher](https://github.com/Agreeable-f/Linux_Guide/wiki/Using-Etcher)
 
 To open Etcher, simply run the .exe you just downloaded (probably in your downloads). (If you don't see the .exe at the end don't worry. Go to the view tab at the top of file explorer, and click the "Show file extensions" check box. You should now be able to see the .exe)
 
