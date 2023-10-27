@@ -1,10 +1,12 @@
 ### For putting Linux on the USB we have a few options. Doing any one of which will remove everything on your USB drive so make sure you have everything backed up.
 
-(Each section has their own dedicated page which you can access by either using the side bar or clicking the header of that section)
+(Each section has their own dedicated page which you can access by either using the side bar or clicking the header of that section, or you can follow their respective guides here.)
 
 <div id='o1balena'/>
-<details open>
 
+## [Option 1. Balena Etcher (We'll be using this option for the rest of the guide)](https://github.com/Agreeable-f/Linux_Guide/wiki/Option-1.-Balena-Etcher)
+
+<details>
 <summary> Option 1. Balena Etcher (We'll be using this option for the rest of the guide.) </summary>
 <br>
 Balena Etcher etches or burns the image on to that USB. Similar to burning a CD back in the day. This means that you will only be able to boot to that single ISO or image that's burned to that USB drive. Though much more limited this method is alot simpler and will serve it's purpose for this guide.
@@ -47,6 +49,9 @@ Let it finish and when it does, you're ready to use your USB. No need to un-plug
 </details>
 
 <div id='o2rufus'/>
+
+## [Option 2. Rufus](https://github.com/Agreeable-f/Linux_Guide/wiki/Option-2.-Rufus)
+
 <details>
 <summary> Option 2. Rufus </summary>
 <br>
@@ -90,6 +95,9 @@ Let it finish doing it's thing and when it's done you can close Rufus. No need t
 </details>
 
 <div id='o3ventoy'/>
+
+## [Option 3. Ventoy](https://github.com/Agreeable-f/Linux_Guide/wiki/Option-3.-Ventoy)
+
 <details>
 <summary> Option 3. Ventoy </summary>
 <br>
