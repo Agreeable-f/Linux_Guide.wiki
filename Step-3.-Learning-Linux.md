@@ -23,11 +23,11 @@ The live environment is where you can use fully featured Linux without having to
 For more info see this wikipedia article https://en.wikipedia.org/wiki/Kernel_%28operating_system%29
 
 <div id='Term_DE'/>
-- DE: DE is short for Desktop Environment. A Desktop Environment is a bundle of programs that allow you to interact with your computer. Think of your task bar and start menu. That's all part of the DE. In the case of this guide we'll be using one called Plasma by KDE. gnome is also a different DE.
+- DE/Desktop Environment: A Desktop Environment is a bundle of programs that allow you to interact with your computer. Think of your task bar and start menu. That's all part of the DE. In the case of this guide we'll be using one called Plasma by KDE. gnome is also a different DE.
 For more info see this wikipedia article https://en.wikipedia.org/wiki/Desktop_environment
 
 <div id='Term_WM'/>
-- WM: WM is short for Window Manager. A Window Manager is software that, as the name implies, manages your windows (the little boxes of programs that show up on your screen like google). The window manager mainly handles their position and how they move around, though that's a gross oversimplification.
+- WM/Window Manager: A Window Manager is software that, as the name implies, manages your windows (the little boxes of programs that show up on your screen like google). The window manager mainly handles their position and how they move around, though that's a gross oversimplification.
 For more info see this wikipedia article https://en.wikipedia.org/wiki/Window_manager
 
 <div id='Term_Package_Manager'/>
