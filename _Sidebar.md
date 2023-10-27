@@ -1,3 +1,5 @@
+[Home page and Table of Contents](https://github.com/Agreeable-f/Linux_Guide/wiki)
+
 1. [Prep. Shopping list](https://github.com/Agreeable-f/Linux_Guide/wiki/Prep.-Shopping-List)
 2. [Step 1. Getting Linux on your USB](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-1.-Getting-Linux-on-your-USB)
     1. [Option 1. Balena Etcher](#o1balena)
