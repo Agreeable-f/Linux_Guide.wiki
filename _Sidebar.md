@@ -20,5 +20,5 @@
             1. [Navigating Ventoy](#navventoy)
         3. [Changing the boot order](#bootorder)
 4. [Step 3. Learning Linux](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-3.-Learning-Linux)
-    1. [The Live Environment](#liveenv)
-    2. [Some important terms](#terms)
+    1. [Some important terms](#terms)
+    2. [The Live Environment](#liveenv)
