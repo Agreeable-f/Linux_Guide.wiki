@@ -10,4 +10,4 @@ For Balena Etcher we'll use the portable version as it skips the need to install
 
 Now plug in your USB drive and you're ready to use etcher.
 
-[Using Etcher]()
+[Using Etcher](https://github.com/Agreeable-f/Linux_Guide/wiki/Using-Etcher)
