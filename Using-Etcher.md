@@ -6,7 +6,7 @@ To open Etcher, simply run the .exe you just downloaded (probably in your downlo
 
 To run the .exe you can either double click it (left click). Or right click it and select run as admin.(NOTE: Running as admin may fix some issues when running Etcher so it is generally suggested to use this method) This should open Etcher.
 
-Now that Etcher is open you should see an big button on the left saying "Flash from file". Click that button and select the Fedora Linux ISO that you downloaded in [Prep. Shopping List](#shopping_list). (probably in your downloads)
+Now that Etcher is open you should see an big button on the left saying "Flash from file". Click that button and select the Fedora Linux ISO that you downloaded in [Prep. Shopping List](https://github.com/Agreeable-f/Linux_Guide/wiki/Prep.-Shopping-List). (probably in your downloads)
 
 ![Balena Etcher Flash Button](https://github.com/Agreeable-f/Linux_Guide/blob/main/Images/balena_image_button.png)
 
