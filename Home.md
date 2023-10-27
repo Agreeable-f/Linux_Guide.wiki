@@ -1,10 +1,12 @@
 # Welcome to the Linux Guide! This is a step by step guide to your first time in Linux!
 
-### This is an in-depth guide you through your first time using linux from being a complete beginner with computers.
+## This is an in-depth guide you through your first time using Linux from being a complete beginner with computers.
 
-### The method in this guide doesn't require you to install linux to try it out, however there will be instructions on how to do that as well.
+### The method in this guide doesn't require you to install Linux to try it out, however there will be instructions on how to do that as well.
 
-### Contents
+### Please read through the guide before following it, just so you have an idea of what to do
+
+## Contents
 [Home page and Table of Contents](https://github.com/Agreeable-f/Linux_Guide/wiki)
 
 1. [Prep. Shopping list](https://github.com/Agreeable-f/Linux_Guide/wiki/Prep.-Shopping-List)
