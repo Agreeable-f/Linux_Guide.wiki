@@ -7,7 +7,7 @@
 ## [Option 1. Balena Etcher (We'll be using this option for the rest of the guide)](https://github.com/Agreeable-f/Linux_Guide/wiki/Option-1.-Balena-Etcher)
 
 <details>
-<summary> Option 1. </summary>
+<summary> Option 1. Balena Etcher</summary>
 <br>
 Balena Etcher etches or burns the image on to that USB. Similar to burning a CD back in the day. This means that you will only be able to boot to that single ISO or image that's burned to that USB drive. Though much more limited this method is alot simpler and will serve it's purpose for this guide.
 
