@@ -114,6 +114,8 @@ You'll want the one with windows.zip at the end. As ventoy gets updated the veri
 
 ![Ventoy Download Button](https://github.com/Agreeable-f/Linux_Guide/blob/main/Images/ventoy_download.png)
 
+Once you have Ventoy downloaded, You're ready to set it up for use
+
 <div id='suventoy'/>
 
 ### Setting up Ventoy
@@ -123,7 +125,11 @@ There's a more informative guide on how to do this here: https://www.ventoy.net/
 #### NOTE: The above guide doesn't cover things super in-depth so if you're a total novice it may be intimidating.
 
 
-First, unzip the .zip that you downloaded. To do this open file explorer and find the .zip file you just downloaded (probably in your downloads). Right click on the file and click extract here. This will make a folder named the same as the zip file. (If you don't see the .zip at the end don't worry. Go to the view tab at the top of file explorer, and click the "Show file extensions" check box. You should now be able to see the .zip)
+First, unzip the .zip that you downloaded. To do this open file explorer and find the .zip file you just downloaded (probably in your downloads). Right click on the file and click extract here. 
+
+![Extract here Menu]()
+
+This will make a folder named the same as the zip file. (If you don't see the .zip at the end don't worry. Go to the view tab at the top of file explorer, and click the "Show file extensions" check box. You should now be able to see the .zip)
 
 (Optionally, If you want to be organized i suggest putting the ventoy folder in your documents folder for easy access. Now it won't get lost in your downloads.) 
 
@@ -152,6 +158,8 @@ Once you have your USB drive selected, click Install and let it do it's thing.
 When it's done the boxes "Ventoy in Package" and "Ventoy in Device" should match
 
 ![Ventoy Completed Screen](https://github.com/Agreeable-f/Linux_Guide/blob/main/Images/ventoy_completed.png)
+
+Once that's finished, you're ready to put your ISO on your USB
 
 <div id='isotoventoy'/>
 
