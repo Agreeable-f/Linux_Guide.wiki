@@ -32,7 +32,7 @@ First, unzip the .zip that you downloaded. To do this open file explorer and fin
 (Optionally, If you want to be organized i suggest putting the ventoy folder in your documents folder for easy access. Now it won't get lost in your downloads.) 
 
 
-Now you're ready to [Use Ventoy](https://github.com/Agreeable-f/Linux_Guide/wiki/Using-Ventoy)
+Now plug in your USB drive and you're ready to [Use Ventoy](https://github.com/Agreeable-f/Linux_Guide/wiki/Using-Ventoy)
 
 <div id='useventoy'/>
 
