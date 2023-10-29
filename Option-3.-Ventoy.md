@@ -58,7 +58,7 @@ When it's done the boxes "Ventoy in Package" and "Ventoy in Device" should match
 
 ![Ventoy Completed Screen](https://github.com/Agreeable-f/Linux_Guide/blob/main/Images/ventoy_completed.png)
 
-Once that's finished, you're ready to [put your ISO on your USB](https://github.com/Agreeable-f/Linux_Guide/wiki/Option-3.-Ventoy#putting-your-iso-on-your-usb)
+Once that's finished, you're ready to put your ISO on your USB
 
 <div id='isotoventoy'/>
 
