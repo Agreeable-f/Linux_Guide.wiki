@@ -1,4 +1,4 @@
-### Changing the Boot Order
+## Changing the Boot Order
 
 Lastly, we'll need to tell your computer what drive too boot off of. In our case, it's the USB drive. 
 
