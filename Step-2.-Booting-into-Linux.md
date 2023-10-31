@@ -28,7 +28,7 @@ Some computers will tell you what key leads to the bios when they boot. Most com
 
 ### [Navigating your BIOS]()
 
-Navigation or more simply moving around in your BIOS is done mostly through arrow keys and the enter key, though some allow you to use your mouse. Once you're done making changes, the f10 key will be to save and exit. (optionally you could go to the exit tab and select "Exit Saving Changes")
+Navigation or more simply moving around in your BIOS is done mostly through arrow keys and the enter key, though some allow you to use your mouse. Once you're done making changes, the f10 key will be to save and exit. (Optionally you could go to the exit tab and select "Exit Saving Changes")
 
 If your bios has an advanced mode, you'll want to enable it.
 
@@ -54,7 +54,7 @@ Lastly, we'll need to tell your computer what drive too boot off of. In our case
 
 To do this, navigate to the "Boot" section of your bios. (if your bios has a "Item Specific Help" section on the right then follow the instructions to move your USB drive, probably called "USB HDD: Generic USB Device", to the top of the list)
 
-Once that is all done, hit the "F10" key on your keyboard to Save and Exit. This should reboot your computer into the USB drive you just set. You should now be able to move on to [Step 3.](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-3.-Learning-Linux)
+Once that is all done, hit the "F10" key on your keyboard to Save and Exit. (Optionally you could go to the exit tab and select "Exit Saving Changes") This should reboot your computer into the USB drive you just set. You should now be able to move on to [Step 3.](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-3.-Learning-Linux)
 
 <div id='navventoy'/>
 <details>
