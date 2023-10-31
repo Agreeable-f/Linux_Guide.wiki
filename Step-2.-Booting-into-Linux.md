@@ -16,7 +16,7 @@ The BIOS is also where you can change what drive your pc uses to boot. We'll be 
 
 <div id='tobios'/>
 
-### Getting to your BIOS
+### [Getting to your BIOS]()
 
 To get to your BIOS you will need to hold a key while your computer is booting.
 
@@ -26,7 +26,7 @@ Some computers will tell you what key leads to the bios when they boot. Most com
 
 <div id='navbios'/>
 
-### Navigating your BIOS
+### [Navigating your BIOS]()
 
 Navigation or more simply moving around in your BIOS is done mostly through arrow keys and the enter key, though some allow you to use your mouse. Once you're done making changes, the f10 key will be to save and exit. (optionally you could go to the exit tab and select "Exit Saving Changes")
 
@@ -34,11 +34,17 @@ If your bios has an advanced mode, you'll want to enable it.
 
 <div id='secure boot'/>
 
-### Disabling Secure boot
+### [Disabling Secure Boot]()
 
 Some Linux distros won't boot if "Secure Boot" is enabled, so we're going to disable it. Don't worry, you're not losing security by doing this.
 
 To disable Secure Boot, navigate to the "Security" tab in your bios. (Some bios' may have it under advanced) Then, once you've found the "Secure Boot" option, highlight it by moving over it, then selecting it by hitting the "Enter" key on your keyboard, then selecting "Disabled", and hitting "Enter" once more.
+
+<div id='usbboot'/>
+
+### [Enabling USB Boot]()
+
+In ordered to boot of that USB drive we made in [Step 1.](https://github.com/Agreeable-f/Linux_Guide/wiki/Step-1.-Getting-Linux-on-your-USB) we need to enable "USB Boot"
 
 <div id='navventoy'/>
 <details>
