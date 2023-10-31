@@ -48,6 +48,8 @@ In ordered to boot of that USB drive we made in [Step 1.](https://github.com/Agr
 
 Navigate to the "Boot" section and find "USB Boot". Like we did before, highlight it by moving over it, then selecting it by hitting the "Enter" key on your keyboard, then selecting "Enabled", and hitting "Enter" once more.
 
+<div id='bootorder'/>
+
 ### Changing the Boot Order
 
 Lastly, we'll need to tell your computer what drive too boot off of. In our case, it's the USB drive. 
