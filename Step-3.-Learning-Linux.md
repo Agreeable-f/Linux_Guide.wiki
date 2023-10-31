@@ -1,6 +1,8 @@
 <div id='terms'/>
 
 ## Some important terms 
+<details>
+<summary> Some important terms </summary>
 
 <div id='Term_ISO'/>
 - ISO: An ISO, also known as an *image*, is an archive, usually as a backup of optical media like CD's. In this case it's used to distribute a copy of linux. Not too different from physical install disks from back in the day.
@@ -31,6 +33,7 @@ For more info see this wikipedia article https://en.wikipedia.org/wiki/Bootloade
 - Linux: Linux refers to the Linux kernel itself, Though people often associate it with the full operating system.
 For more context (and an inside joke with the linux community) see this copypasta https://stallman-copypasta.github.io/
 
+</details>
 
 <div id='liveenv'/>
 
